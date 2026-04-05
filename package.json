@@ -1,0 +1,28 @@
+{
+  "name": "claudeo",
+  "version": "0.1.0",
+  "description": "Claudio — the executive officer that manages your Claude Code agents from GAMEPLAN.md files",
+  "type": "module",
+  "bin": {
+    "claudio": "./dist/index.js",
+    "claudeeo": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.1",
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "hono": "^4.7.6",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
